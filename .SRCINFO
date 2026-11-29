@@ -1,0 +1,10 @@
+pkgbase = quark-splash-dark
+	pkgdesc = QuarksSplash for Plasma KDE
+	pkgver = 20.7.1
+	pkgrel = 1
+	url = https://github.com/adrianmx/QuarksSplashDark
+	arch = any
+	license = GPL-2.0-or-later
+	depends = plasma-workspace
+
+pkgname = quark-splash-dark

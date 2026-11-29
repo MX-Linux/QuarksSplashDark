@@ -20,7 +20,8 @@ pkgrel=1
 pkgdesc="QuarksSplash for Plasma KDE"
 arch=('any')
 url="https://github.com/adrianmx/QuarksSplashDark"
-license=('GPLv2+')
+license=('GPL-2.0-or-later')
+depends=('plasma-workspace')
 source=("QuarksSplashDark-source.tar")
 sha256sums=('SKIP')
 
