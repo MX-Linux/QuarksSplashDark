@@ -1,0 +1,24 @@
+# QuarksSplashDark - Arch Linux Package
+
+This is the Arch Linux packaging for QuarksSplashDark, a dark theme splash screen for KDE Plasma.
+
+## Building
+
+To build the package:
+
+```bash
+makepkg -si
+```
+
+## Files
+
+- `PKGBUILD`: Package build script
+- `.SRCINFO`: Package metadata
+
+## Dependencies
+
+- plasma-workspace
+
+## Installation
+
+The package installs the theme files to `/usr/share/plasma/look-and-feel/QuarksSplashDark/`.
