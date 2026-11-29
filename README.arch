@@ -4,7 +4,7 @@ This is the Arch Linux packaging for QuarksSplashDark, a dark theme splash scree
 
 ## Building
 
-To build the package:
+To build and install the package locally, from the repository root:
 
 ```bash
 makepkg -si
@@ -12,8 +12,12 @@ makepkg -si
 
 ## Files
 
-- `PKGBUILD`: Package build script
-- `.SRCINFO`: Package metadata
+- `PKGBUILD`: Package build script for local builds. It installs straight from
+  the git checkout, so it must be run from the repository root.
+- `.SRCINFO`: Package metadata for `PKGBUILD`. Regenerate it after changing the
+  PKGBUILD with `makepkg --printsrcinfo > .SRCINFO`.
+- `arch/PKGBUILD`: Package build script for the Open Build Service, which builds
+  from a source tarball instead of a checkout. Keep it in sync with `PKGBUILD`.
 
 ## Dependencies
 
